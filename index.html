@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Shilu 💗</title>
+<style>
+:root{
+  --bg1:#ffe4ee;--bg2:#ffc2d8;--card:#fff8fb;--text:#5a1f3a;--accent:#e0457b;--soft:#b86a8b;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg1:#3a1527;--bg2:#5a1f3a;--card:#4a1a30;--text:#ffe4ee;--accent:#ff7aa8;--soft:#e7a3be}
+}
+:root[data-theme="dark"]{--bg1:#3a1527;--bg2:#5a1f3a;--card:#4a1a30;--text:#ffe4ee;--accent:#ff7aa8;--soft:#e7a3be}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background:linear-gradient(160deg,var(--bg1),var(--bg2));
+  color:var(--text);
+  font-family:Georgia,"Times New Roman",serif;
+  display:flex;align-items:center;justify-content:center;
+  padding:20px;overflow-x:hidden;
+}
+.card{
+  background:var(--card);
+  max-width:460px;width:100%;
+  border-radius:28px;
+  padding:44px 30px;
+  text-align:center;
+  box-shadow:0 20px 50px rgba(224,69,123,.25);
+  position:relative;z-index:1;
+}
+.heart{font-size:44px;animation:beat 1.6s ease-in-out infinite}
+h1{font-size:2rem;margin:12px 0 4px;color:var(--accent);font-weight:700}
+.sub{color:var(--soft);margin:0 0 28px;font-style:italic}
+p.line{font-size:1.2rem;line-height:1.6;margin:0 0 18px;opacity:0;animation:fade 1s ease forwards}
+p.line:nth-of-type(1){animation-delay:.6s}
+p.line:nth-of-type(2){animation-delay:1.6s}
+p.line:nth-of-type(3){animation-delay:2.6s}
+.big{font-weight:700;color:var(--accent)}
+.sign{margin-top:26px;color:var(--soft);font-style:italic;opacity:0;animation:fade 1s ease 3.6s forwards}
+.float{position:fixed;bottom:-40px;font-size:20px;opacity:.5;animation:rise linear infinite;pointer-events:none}
+@keyframes fade{to{opacity:1}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+@keyframes rise{to{transform:translateY(-110vh)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}p.line,.sign{opacity:1}}
+</style>
+</head>
+<body>
+<div class="float" style="left:8%;animation-duration:11s">💗</div>
+<div class="float" style="left:28%;animation-duration:15s;animation-delay:3s">🌸</div>
+<div class="float" style="left:55%;animation-duration:12s;animation-delay:1s">💗</div>
+<div class="float" style="left:78%;animation-duration:14s;animation-delay:5s">🌸</div>
+<div class="float" style="left:92%;animation-duration:10s;animation-delay:2s">💗</div>
+
+<main class="card">
+  <div class="heart">💗</div>
+  <h1>Happy Birthday, Shilu</h1>
+  <p class="sub">a little something for you</p>
+  <p class="line">You’re always there for me.</p>
+  <p class="line">No matter what, you show up.</p>
+  <p class="line big">You’re the most important person to me.</p>
+  <p class="sign">With all my love,<br>Desmond</p>
+</main>
+</body>
+</html>
